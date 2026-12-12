@@ -13,6 +13,8 @@
     { "source": "/catch-the-correct-answer", "destination": "/games/catch-the-correct-answer.html" },
     { "source": "/math-buggy-rush", "destination": "/games/math-buggy-rush.html" },
     { "source": "/car-game", "destination": "/games/math-buggy-rush.html" },
-    { "source": "/car-game-omega-weld", "destination": "/games/math-buggy-rush.html" }
+    { "source": "/car-game-omega-weld", "destination": "/games/math-buggy-rush.html" },
+    { "source": "/maths-archery", "destination": "/games/maths-archery.html" },
+    { "source": "/math-snake", "destination": "/games/math-snake.html" }
   ]
 }
